@@ -1,15 +1,18 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 
+// This value will lag behind.
 let freeSamplesEaten = 0;
 
 function App() {
   // const [count, setCount] = useState(0)
+  // setting state also triggers a refresh.
+  // So when you click the button, it will change the value of firstName and ALSO refresh the component.
   const [firstName, setFirstName] = useState("")
 
   function handleGiveFreeIceCream(){
+
+    // This will only update the variable, but not refresh the component.
     freeSamplesEaten++;
     console.log(freeSamplesEaten)
   }
