@@ -1,0 +1,46 @@
+.hero-image {
+  /* background-image: url("/ice-cream-hero.jpg"); */
+  background-image: linear-gradient(200deg, rgba(255, 255, 255, 0), 75%, rgba(50, 50, 50, 1.0)), url("/ice-cream-hero.jpg");
+  height: 80vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  font-size: 3em;
+  color: white;
+}
+
+.hero-text-container {
+  position: absolute;
+  bottom: 15%;
+}
+
+.row {
+  display: flex;
+}
+
+.column {
+  flex: 1;
+}
+
+.with-scroll {
+    overflow-y: scroll;
+    height: 50vh;
+}
+
+footer {
+  background-color: black;
+  color: whitesmoke;
+}
+
+.free-samples {
+  color: lavenderblush;
+  padding: 1em;
+  font-size: larger;
+  width: 1em;
+  border-radius: 10px;
+  border: solid lightsalmon;
+}
